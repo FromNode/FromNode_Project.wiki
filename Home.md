@@ -1,6 +1,6 @@
 Welcome to the FromNode_Project wiki!
 
-# what is FromNode?
+# What is FromNode?
 
 # What AI solutions are being developed?
 
